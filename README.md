@@ -2,8 +2,8 @@
 
 Официальный репозиторий приложений и APK-каталога для **OpenStation Market**, встроенного в прошивку **OpenStation Max** (Яндекс Станция Макс).
 
-- **Основной JSON каталога:** [`catalog.json`](https://raw.githubusercontent.com/Olegu621/openstation-market-apps/main/catalog.json) (41 приложений, без дублей package ID)
-- **Полный архивный JSON (включая `-NoUpd` / beta варианты):** [`catalog-all.json`](https://raw.githubusercontent.com/Olegu621/openstation-market-apps/main/catalog-all.json) (44 сборок)
+- **Основной JSON каталога:** [`catalog.json`](https://raw.githubusercontent.com/Olegu621/openstation-market-apps/main/catalog.json) (43 приложений, без дублей package ID)
+- **Полный архивный JSON (включая `-NoUpd` / beta варианты):** [`catalog-all.json`](https://raw.githubusercontent.com/Olegu621/openstation-market-apps/main/catalog-all.json) (46 сборок)
 - **Бинарные APK-файлы:** [GitHub Release `apps-v1`](https://github.com/Olegu621/openstation-market-apps/releases/tag/apps-v1)
 - **Источник исходной подборки (YaOS):** [Публикация на Дзене](https://dzen.ru/a/aQnQQMeD1Tf7CtBZ) и архив Яндекс Диска
 
@@ -16,7 +16,7 @@
 https://raw.githubusercontent.com/Olegu621/openstation-market-apps/main/catalog.json
 ```
 
-## Список всех сборок (44 APK)
+## Список всех сборок (46 APK)
 
 | Приложение | Категория | Package ID | Версия | Размер | Ссылка на APK | Примечание |
 |---|---|---|---|---|---|---|
@@ -32,11 +32,13 @@ https://raw.githubusercontent.com/Olegu621/openstation-market-apps/main/catalog.
 | **BYLAMPA** | Кинотеатры | `top.rootu.bylumpa` | `1.12.5` (`552`) | 11.4 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/bylampa-top.rootu.bylumpa-v1.12.5-c552.apk) | Основной каталог |
 | **Deeplex** | Кинотеатры | `cc.deeplex.smart` | `1.7.5` (`175`) | 2.2 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/deeplex-cc.deeplex.smart-v1.7.5-c175.apk) | Основной каталог |
 | **GetsTV** | Кинотеатры | `com.example.getstvwebview` | `1.0` (`1`) | 4.1 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/getstv-com.example.getstvwebview-v1.0-c1.apk) | Основной каталог |
+| **HDRezka** | Кинотеатры | `com.raccoon.hdrezkav2` | `0.4.3` (`1`) | 14.6 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/hdrezka-com.raccoon.hdrezkav2-v0.4.3-c1.apk) | Основной каталог |
 | **Kinopub** | Кинотеатры | `com.kinopub` | `1.34` (`1`) | 7.6 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/kinopub-com.kinopub-v1.34-c1.apk) | Основной каталог |
 | **LAMPA** | Кинотеатры | `top.rootu.lampa` | `1.12.5` (`552`) | 11.3 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/lampa-top.rootu.lampa-v1.12.5-c552.apk) | Основной каталог |
 | **LazyMedia Deluxe** | Кинотеатры | `com.lazycatsoftware.lmd` | `3.452` (`3452`) | 10.9 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/lazymediadeluxe-com.lazycatsoftware.lmd-v3.452-c3452.apk) | Основной каталог |
 | **Lift** | Кинотеатры | `io.lift.app` | `0.2.42` (`33`) | 3.5 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/lift-io.lift.app-v0.2.42-c33.apk) | Основной каталог |
 | **LostFilm TV** | Кинотеатры | `ru.twicker.lostfilmtv` | `0.1.50` (`50`) | 7.6 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/lostfilm-ru.twicker.lostfilmtv-v0.1.50-c50.apk) | Основной каталог |
+| **NArezka TV** | Кинотеатры | `dev.narezkatv.app` | `0.6.10` (`23`) | 4.8 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/narezka_tv-dev.narezkatv.app-v0.6.10-c23.apk) | Основной каталог |
 | **NUM** | Кинотеатры | `ru.yourok.num` | `1.0.150` (`150`) | 16.0 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/num-ru.yourok.num-v1.0.150-c150.apk) | Основной каталог |
 | **VoKino** | Кинотеатры | `ru.vokino.web` | `1.0.17` (`18`) | 2.4 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/vokino-ru.vokino.web-v1.0.17-c18.apk) | Основной каталог |
 | **Zona TV** | Кинотеатры | `free.zona` | `3.0.61` (`1061`) | 18.9 МБ | [Скачать](https://github.com/Olegu621/openstation-market-apps/releases/download/apps-v1/zona-free.zona-v3.0.61-c1061.apk) | Основной каталог |
